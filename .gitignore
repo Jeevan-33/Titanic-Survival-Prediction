@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+
+# Dataset files
+train.csv
+test.csv
+gender_submission.csv
+
+# Kaggle submission
+submission.csv
+
+# OS files
+.DS_Store
+Thumbs.db
